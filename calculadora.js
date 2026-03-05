@@ -12,8 +12,9 @@ function digitar(caractere) {
 
 
 function limpar() {
-    document.getElementById("visor").value = "0";+
-}
+    document.getElementById("visor").value = "0";
+    }
+    
 
     function calcular() {
     const visor = document.getElementById("visor");
